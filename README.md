@@ -1,7 +1,7 @@
 # DAW Page
 **Free notepad for your DAW, by SpotLight Software**
 
-> ⚠️ **Alpha version (v0.1.7)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
+> ⚠️ **Alpha version (v0.1.9)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
 
 ![DAW Page](DAW-Page.png)
 
@@ -11,16 +11,35 @@ DAW Page is a notepad that runs inside your DAW as a VST3 plugin, or on its own 
 
 ---
 
+## What's new in v0.1.9
+- **Undo / Redo** (Ctrl+Z / Ctrl+Y) in all groups and tables
+- **Paper mode** – white page with black text, ready for printing
+- **Welcome screen** on the first start (page mode, INFO bar, floating toolbars)
+- **Floating toolbar for tables** and better copy / paste of cells (also from Excel)
+- **Print and PDF** look exactly like the A4 page on the screen
+- **Keyboard shortcuts** for date, time and page number
+- **New → DAW Page document** in the Windows right-click menu
+
+See the [release notes](../../releases/latest) for all changes.
+
+---
+
 ## Features
 
 - **VST3 plugin and Standalone** – the same notepad inside and outside your DAW, with shared settings and colours
 - **A4 page** with 2.5 cm margins, **printing** and **PDF export**
 - **Groups** – blocks of text you place freely on the page, with a title and a frame; they print exactly where they are
-- **Calc Table** – a small table with calculations
+- **Calc Table** – a small table with calculations (=BPM() and =DELAY() can follow your DAW tempo)
+- **Floating toolbar for tables** – bold, italic, alignment, colours, borders, merge cells, rows and columns, AutoSUM, number format (on/off in Settings → Tables)
+- **Undo / Redo** (Ctrl+Z / Ctrl+Y) in text, groups and tables
+- **Paper mode** (under A4) – white page with black text; group bodies, tables and Calc Tables turn white, which prints as transparent
+- **Keyboard shortcuts:** Alt+Shift+D date, Alt+Shift+T time, Alt+Shift+P page number (like in Word)
 - **Autocomplete** with import and export
 - **Spell check and rhymes** – work with dictionary files in `Data\DAW Page\Dictionaries` (dictionaries are not included); several languages and your own word list. The red wavy underline never appears in print or any export.
 - **.dapa project files**
 - Always opens with an empty page
+- **Welcome screen** on the first start – choose Free / A4 / A4 Paper, the INFO bar and the floating toolbars (open it again in Settings → Help)
+- **Right-click → New → DAW Page document** in Windows Explorer (after the .dapa file association is set up in Settings)
 - Custom colours, with favourites, a "reset to default" button and a "close" button
 - Languages: English, German, Croatian
 - Remembers the window size
@@ -35,12 +54,13 @@ DAW Page is a notepad that runs inside your DAW as a VST3 plugin, or on its own 
 
 👉 **[Download the latest version](../../releases/latest)**
 
-There are two zips on the Releases page. Download the one you need:
+There are three zips on the Releases page. Download the VST3 or the Standalone zip:
 
 | Zip | Contains |
 |---|---|
 | `DAWPage_VST3.zip` | `DAW Page.vst3` (plugin), `Open SLS Plugins Folder`, `Open SLS Common VST3 Folder`, `DAWPage_Quick_User_Manual.pdf`, `README.txt`, `EULA.txt` |
 | `DAWPage_Standalone.zip` | `DAW Page.exe` (program), `Open SLS Programs Folder`, `DAWPage_Quick_User_Manual.pdf`, `README.txt`, `EULA.txt` |
+| `DAWPage.zip` | `DAW Page.vst3` and `DAW Page.exe` – used by the built-in update (you don't need to download it) |
 
 **Download DAW Page only from the official GitHub page:**
 https://github.com/spotlight-software/daw-page/releases

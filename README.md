@@ -1,24 +1,27 @@
 # DAW Page
 **Free notepad for your DAW, by SpotLight Software**
 
-> ⚠️ **Alpha version (v0.1.9)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
+> ⚠️ **Alpha version (v0.2.0)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
 
 ![DAW Page](DAW-Page.png)
 
 DAW Page is a notepad that runs inside your DAW as a VST3 plugin, or on its own as a portable program (Standalone). Write lyrics, mix notes, ideas and tables right where you make your music.
 
-📖 **[Quick User Manual (PDF)](DAWPage_Quick_User_Manual.pdf)** – also included in both zips.
+📖 **[Quick User Manual (PDF)](DAWPage_Quick_User_Manual_0.2.0.pdf)** – also included in both zips.
 
 ---
 
-## What's new in v0.1.9
-- **Undo / Redo** (Ctrl+Z / Ctrl+Y) in all groups and tables
-- **Paper mode** – white page with black text, ready for printing
-- **Welcome screen** on the first start (page mode, INFO bar, floating toolbars)
-- **Floating toolbar for tables** and better copy / paste of cells (also from Excel)
-- **Print and PDF** look exactly like the A4 page on the screen
-- **Keyboard shortcuts** for date, time and page number
-- **New → DAW Page document** in the Windows right-click menu
+## What's new in v0.2.0
+- **Home screen** (Ctrl+Alt+H) – new project, last projects, templates and favourites as cards
+- **Linked tables** – a table can be loaded from another DAW Page document and refreshed
+- **Calc tables** – the first row is an ordinary row, white cell and formula editor
+- **A4 Paper look** – white sheet, black edges, grey margins (on the screen only)
+- **Presets** for New group, New table and New Calc table, plus "New table from Excel (clipboard)"
+- **Text group** with attached groups and magnet (Alt + drag)
+- **INFO bar** and **drawing layers** (up to 5) with the text tool
+- **Auto Save** with a restore question on close (Standalone)
+- **Automatic language** (according to Windows) and settings search in English, German and Croatian
+- **SLS Updater** – updates the Standalone and the VST3 from inside the program
 
 See the [release notes](../../releases/latest) for all changes.
 
@@ -58,8 +61,8 @@ There are three zips on the Releases page. Download the VST3 or the Standalone z
 
 | Zip | Contains |
 |---|---|
-| `DAWPage_VST3.zip` | `DAW Page.vst3` (plugin), `Open SLS Plugins Folder`, `Open SLS Common VST3 Folder`, `DAWPage_Quick_User_Manual.pdf`, `README.txt`, `EULA.txt` |
-| `DAWPage_Standalone.zip` | `DAW Page.exe` (program), `Open SLS Programs Folder`, `DAWPage_Quick_User_Manual.pdf`, `README.txt`, `EULA.txt` |
+| `DAWPage_VST3.zip` | `DAW Page.vst3` (plugin), `Open SLS Plugins Folder`, `Open SLS Common VST3 Folder`, `DAWPage_Quick_User_Manual_0.2.0.pdf`, `README.txt`, `EULA.txt` |
+| `DAWPage_Standalone.zip` | `DAW Page.exe` (program), `Open SLS Programs Folder`, `DAWPage_Quick_User_Manual_0.2.0.pdf`, `README.txt`, `EULA.txt` |
 | `DAWPage.zip` | `DAW Page.vst3` and `DAW Page.exe` – used by the built-in update (you don't need to download it) |
 
 **Download DAW Page only from the official GitHub page:**
